@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebUI", "WebUI\WebUI.csproj", "{68A097C0-9EAC-4E25-A123-47DAD5183C5B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimulationBackend", "SimulationBackend\SimulationBackend.csproj", "{220EA063-FB60-4C3F-B99C-3528F27434E7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68A097C0-9EAC-4E25-A123-47DAD5183C5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68A097C0-9EAC-4E25-A123-47DAD5183C5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68A097C0-9EAC-4E25-A123-47DAD5183C5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68A097C0-9EAC-4E25-A123-47DAD5183C5B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{220EA063-FB60-4C3F-B99C-3528F27434E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{220EA063-FB60-4C3F-B99C-3528F27434E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{220EA063-FB60-4C3F-B99C-3528F27434E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{220EA063-FB60-4C3F-B99C-3528F27434E7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
