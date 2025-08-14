@@ -1,0 +1,31 @@
+@page "/gantt"
+@using SimulationBackend
+@inject IJSRuntime JS
+
+<h3>Manufacturing Simulation (Gantt View)</h3>
+
+<button class="btn btn-primary" @onclick="StartSimulation" disabled="@running">
+    Start
+</button>
+
+@code {
+    private SimulationEngine engine = new();
+    private List<GanttTask> tasks = new();
+    private bool running = false;
+    private DateTime simStart = DateTime.Now;
+    
+    private async Task StartSimulation()
+    {
+        running = true;
+        simStart = DateTime.Now;
+        var cts = new CancellationTokenSource();
+
+        await engine.RunSimulation(() => 
+        {
+            tasks = engine.Tasks.ToList();
+            InvokeAsync(StateHasChanged);
+        }, cts.Token);
+
+        running = false;
+    }
+}

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SimulationBackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b988e7117e2f452415a1d1c4ebc3fcedbf33d92d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fa33ddffee71997ab935652e894e07c5ac0001d6")]
 [assembly: System.Reflection.AssemblyProductAttribute("SimulationBackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SimulationBackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

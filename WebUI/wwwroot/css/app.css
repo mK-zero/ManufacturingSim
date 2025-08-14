@@ -98,6 +98,18 @@ a, .btn-link {
         content: var(--blazor-load-percentage-text, "Loading");
     }
 
+.gantt-chart {
+    position: relative; height: 200px;
+    border: 1px solid #ccc; background: #f9f9f9;
+}
+
+.gantt-bar {
+    position: absolute; height: 30px;
+    background-color: #4caf50; color: white;
+    text-align: center; line-height: 30px;
+    border-radius: 4px; font-size: 12px;
+}
+
 code {
     color: #c02d76;
 }
